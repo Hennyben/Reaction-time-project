@@ -14,11 +14,11 @@ SKU-4319 Motion sensor
 
 ## Pictures:
 
-## How to run the Program
+## How to run the Program:
 
-## What the code does
+## What the code does:
 
-## Resources
+## Resources:
 https://gpiozero.readthedocs.io/en/stable/recipes.html#motion-sensor
 https://forums.raspberrypi.com/viewtopic.php?t=204237
 https://thingsdaq.org/2022/10/02/7-segment-led-display-with-raspberry-pi/
