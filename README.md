@@ -1,6 +1,7 @@
 # Reaction-time-project
 ## What it does:
-It uses a motion sensor to detect movement to stop a randomly starting timer to test someones reaction time
+It uses a motion sensor to detect movement to stop a randomly starting timer to test someone's reaction time
+It solves the problem of not reacting to things fast enough, whether in games or sports.
 
 ## Materials:
 Raspberry pi
@@ -13,6 +14,7 @@ SKU-4319 Motion sensor
 4 M/M wires
 
 ## Pictures:
+<img width="1304" height="401" alt="image" src="https://github.com/user-attachments/assets/8ab2cbc6-674d-4b22-8988-2eb8f8fa6e26" />
 
 ## How to run the Program:
 
