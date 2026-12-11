@@ -13,8 +13,13 @@ SKU-4319 Motion sensor
 7 M/F wires
 4 M/M wires
 
-## Pictures:
+## How to wire it:
 <img width="1304" height="401" alt="image" src="https://github.com/user-attachments/assets/8ab2cbc6-674d-4b22-8988-2eb8f8fa6e26" />
+<img width="429" height="336" alt="image" src="https://github.com/user-attachments/assets/35078998-4086-4719-b5cd-bb0780f0a998" />
+
+
+## Pictures:
+
 
 ## How to run the Program:
 
